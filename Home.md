@@ -39,7 +39,10 @@
 4. จะได้ผลลัพธ์หน้าตาแบบนี้
 
 ![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/10.png)
- 
+
+5. กด Build Now จะได้ Result ออกมา
+
+![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/Re_PullCode.PNG)
 
 **Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่าง ๆ เช่น ภาษา Python ได้โดยอัตโนมัติ**
 1. ตั้งชื่อ และ กดเลือก Pipeline -> OK
@@ -54,6 +57,10 @@
 3. จะได้ผลลัพธ์หน้าตาแบบนี้
 
 ![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/13.png)
+
+4. กด Build Now จะได้ Result ออกมา
+
+![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/Re_TestPy.PNG)
  
 
 **ติดตั้งและตั้งค่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้**
@@ -94,6 +101,5 @@
 
 ![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/20.png)
  
-**ผลลัพธ์การจากการ Build**
-![](https://github.com/jutamars/Assignment-1/blob/main/image_jenkins/21.png)
+
  
